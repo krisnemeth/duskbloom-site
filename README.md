@@ -8,17 +8,26 @@ npm install
 npm run dev
 ```
 
-## Preset videos
+## Adding a style
 
-The looping videos in `public/videos` are rendered by the app itself, from
-the real shader. From the repository root:
+The showcase is built from `STYLES` in `app/content.ts`: each style there
+gets a button and its video. So, once the style is in the Mac app:
 
-```sh
-swift build -c release
-for p in tidewater black-ice wisteria-disco hanami-afterparty lagoon maple-mayhem grainient; do
-  .build/release/Lull --video site/public/videos/$p.mp4 $p 12
-done
-```
+1. Add it to `STYLES`, with a one-line blurb and the palette to show it in.
+2. Render its video from the app's real shader. With the app's repo beside
+   this one (`../drift`, or set `LULL_REPO`):
 
-Each is a 12-second seamless loop at 1728 × 1116 (the 16" MacBook Pro's
-default resolution), with a poster `.jpg` beside it.
+   ```sh
+   scripts/render-showcase.sh          # renders styles that have no video yet
+   ```
+
+   Each is a 10-second seamless loop at 1728 × 1116, with a poster `.jpg`.
+   `scripts/render-showcase.sh orb` renders one again; `--all` renders all.
+3. Add a post to `CHANGELOG` in `app/content.ts`, newest first. A post can
+   show the new style with the same video.
+
+## Releases
+
+The changelog is written by hand, so each release gets a short post rather
+than raw commit notes. When Lull or Lull for GNOME ships a version, add its
+post to `CHANGELOG`. Pushing to `main` deploys the site.
