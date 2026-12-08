@@ -169,6 +169,11 @@ export default function Home() {
                   So I ported it to Metal and wrapped it in a menu bar app. It&apos;s
                   my first native Mac app, and it&apos;s free.
                 </p>
+                <p>
+                  My work machine runs Linux, and I wanted Lull there too, so I
+                  made Lull for GNOME: the same styles and palettes, as a GNOME
+                  Shell extension. Also free.
+                </p>
                 <p className="text-text">
                   I&apos;d love to hear from you: what you think of it, a palette
                   or style you&apos;d like, a bug, or just hello. Every message

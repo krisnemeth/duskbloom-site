@@ -3,8 +3,7 @@ import Image from "next/image";
 import ChangelogVideo from "../components/ChangelogVideo";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
-import { DownloadIcon } from "../components/icons";
-import { CHANGELOG, DOWNLOAD, PRESETS, type ChangelogMedia } from "../content";
+import { CHANGELOG, PRESETS, type ChangelogMedia } from "../content";
 
 export const metadata: Metadata = {
   title: "Changelog · Lull",
@@ -85,7 +84,6 @@ function Media({ media }: { media: ChangelogMedia }) {
 }
 
 export default function Changelog() {
-  const [latest] = CHANGELOG;
   return (
     <div className="min-h-screen">
       <Navbar />
@@ -94,12 +92,7 @@ export default function Changelog() {
         <header className="mb-16 border-b border-line pb-12">
           <div className="text-xs font-medium uppercase tracking-[0.2em] text-faint">Changelog</div>
           <h1 className="mt-4 font-serif text-[3.25rem] leading-[1] tracking-[-0.025em] sm:text-[4rem]">What&apos;s new in Lull.</h1>
-          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-3 text-sm text-muted">
-            <a href={DOWNLOAD} className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 font-semibold text-paper transition-transform active:scale-[0.97]">
-              <DownloadIcon /> Download {latest.version}
-            </a>
-            <span>Every release, newest first.</span>
-          </div>
+          <p className="mt-6 text-sm text-muted">Every release, newest first.</p>
         </header>
 
         <ol className="flex flex-col gap-20">

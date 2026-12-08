@@ -8,11 +8,11 @@ import { isPlainClick, scrollToSection, scrollToY, sectionY } from "../lib/scrol
 import { getThemeChoice, setThemeChoice, subscribeTheme, type ThemeChoice } from "../lib/theme";
 import { CheckIcon, CloseIcon, DownloadIcon, MenuIcon, MonitorIcon, MoonIcon, SunIcon } from "./icons";
 
-// Sections in page order; the indicator dots rely on it.
+// Sections in page order; the indicator dots rely on it. Installation isn't
+// here: the filled button at the end of the bar goes there instead.
 const LINKS = [
   { id: "showcase", label: "Showcase" },
   { id: "overview", label: "Overview" },
-  { id: "installation", label: "Installation" },
   { id: "features", label: "Features" },
   { id: "about", label: "About" },
 ];
@@ -247,7 +247,7 @@ export default function Navbar() {
                 className="hidden h-8 items-center gap-1.5 rounded-full bg-text px-3.5 text-sm font-medium text-paper transition-opacity hover:opacity-90 md:inline-flex"
               >
                 <DownloadIcon className="size-4" />
-                Download
+                Installation
               </Link>
               <div className="hidden md:block">{themeButton}</div>
               <button
@@ -290,7 +290,7 @@ export default function Navbar() {
             </nav>
             <div className="flex items-center gap-2 p-2">
               <Link href="/#installation" onClick={(e) => onSectionClick(e, "installation")} className="inline-flex h-8 items-center gap-1.5 rounded-full bg-text px-3.5 text-sm font-medium text-paper">
-                <DownloadIcon className="size-4" /> Download
+                <DownloadIcon className="size-4" /> Installation
               </Link>
               {themeButton}
             </div>
