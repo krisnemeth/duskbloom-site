@@ -38,6 +38,7 @@ export const PRESETS: Preset[] = [
   { id: "hanami-afterparty", name: "Hanami Afterparty", colors: ["#d8a3b5", "#c94f7c", "#22091c"] },
   { id: "tidewater", name: "Tidewater", colors: ["#a47451", "#3b899a", "#000116"] },
   { id: "grainient", name: "Grainient", colors: ["#FF9FFC", "#5227FF", "#B497CF"] },
+  { id: "red-static", name: "Red Static", colors: ["#ee3f9e", "#c4102c", "#0a0306"] },
 ];
 
 export type StyleDemo = { id: string; name: string; blurb: string; preset: string };
@@ -52,6 +53,7 @@ export const STYLES: StyleDemo[] = [
   { id: "soft-aurora", name: "Soft Aurora", blurb: "Two soft bands, slowly breathing.", preset: "hanami-afterparty" },
   { id: "orb", name: "Orb", blurb: "A glowing ring with light running round it.", preset: "black-ice" },
   { id: "blinds", name: "Blinds", blurb: "Gradient slats that sway under a drifting light.", preset: "maple-mayhem" },
+  { id: "b-wall", name: "B-Wall", blurb: "A wall of glowing threads, with red light swelling behind it.", preset: "red-static" },
 ];
 
 export const REQUIREMENTS = ["Apple silicon (M1 or later)", "macOS 14 Sonoma or later", "1.4 MB"];
@@ -95,6 +97,22 @@ export type Release = {
 };
 
 export const CHANGELOG: Release[] = [
+  {
+    version: "1.2.0",
+    date: "2026-12-08",
+    title: "B-Wall, and more fonts",
+    intro: "A new style and a palette made for it, on the Mac and on Linux, and nine more fonts for the wallpaper text on the Mac.",
+    media: [
+      { kind: "video", src: "/videos/showcase/b-wall.mp4", poster: "/videos/showcase/b-wall.jpg", alt: "The B-Wall style: a wall of glowing red threads with a band of light across the middle" },
+    ],
+    items: [
+      "B-Wall: a wall of glowing threads, with clouds of colour drifting behind it and red light swelling up across the middle. At the top and bottom it fades out of view into a slow haze",
+      "Red Static: a new palette, made for B-Wall, though it works with every style",
+      "Nine more fonts for the wallpaper text: Unbounded, Syne, Bungee and Fraunces Italic, plus a Monospace section with JetBrains Mono, IBM Plex Mono, DM Mono, Major Mono Display and VT323",
+      "Letter and line spacing for the wallpaper text",
+    ],
+    outro: "On 1.1.0? Choose Update to Lull 1.2.0 at the top of Lull's menu.",
+  },
   {
     version: "1.1.0",
     date: "2026-12-08",

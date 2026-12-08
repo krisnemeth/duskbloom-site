@@ -26,7 +26,7 @@ export default function Overview() {
       <Card
         className="md:col-span-4 md:row-span-2"
         title="Your colours, or ours"
-        body="Seven palettes built in, or name and save your own: three colours, picked by eye or by hex code. Every palette fits every style."
+        body="Eight palettes built in, or name and save your own: three colours, picked by eye or by hex code. Every palette fits every style."
       >
         <div className="relative min-h-[16rem] flex-1 border-b border-line transition-[background] duration-500" style={{ background: preview(colors) }}>
           <div className="grain" />
@@ -76,8 +76,8 @@ export default function Overview() {
 
       <Card
         className="md:col-span-2"
-        title="Six styles"
-        body="From a grainy gradient to a glowing orb. Switch any time; the colours come with you."
+        title="Seven styles"
+        body="From a grainy gradient to a wall of glowing threads. Switch any time; the colours come with you."
       >
         <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 border-b border-line px-6 py-5 text-sm text-muted">
           {STYLES.map((s) => {
@@ -95,7 +95,7 @@ export default function Overview() {
       <Card
         className="md:col-span-2"
         title="Words, if you want them"
-        body="Up to three lines in the middle of the screen, in one of nine fonts. Drawn once, so it costs nothing."
+        body="Up to three lines in the middle of the screen, in one of eighteen fonts, monospace included, with your own letter and line spacing. Drawn once, so it costs nothing."
       >
         <Tile colors={blackIce.colors} angle={160} className="flex h-[8.5rem] items-center justify-center border-b border-line">
           <div className="relative text-center font-bebas text-[1.9rem] leading-[0.92] text-white/90 drop-shadow-[0_4px_12px_rgb(0_0_0/0.3)]">

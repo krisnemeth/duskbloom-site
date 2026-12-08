@@ -27,7 +27,9 @@ while read -r id preset; do
   elif [[ $# -eq 0 && -f "$out/$id.mp4" ]]; then
     continue
   fi
-  echo "Rendering $id in $preset…"
+  echo "Rendering ${id} in ${preset}…"
   "$repo/.build/release/Lull" --video "$out/$id.mp4" "$preset" 10 "$id"
+  # The still shown before the video plays.
+  ffmpeg -loglevel error -y -ss 3 -i "$out/$id.mp4" -frames:v 1 -q:v 3 "$out/$id.jpg"
 done <<< "$styles"
 echo "Done. Showcase videos are in $out."
