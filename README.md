@@ -15,7 +15,7 @@ gets a button and its video. So, once the style is in the Mac app:
 
 1. Add it to `STYLES`, with a one-line blurb and the palette to show it in.
 2. Render its video from the app's real shader. With the app's repo beside
-   this one (`../drift`, or set `DUSKBLOOM_REPO`):
+   this one (`../duskbloom`, or set `DUSKBLOOM_REPO`):
 
    ```sh
    scripts/render-showcase.sh          # renders styles that have no video yet

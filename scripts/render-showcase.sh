@@ -7,11 +7,11 @@
 #   scripts/render-showcase.sh aurora orb    # these again
 #   scripts/render-showcase.sh --all
 #
-# Needs the app's repo beside this one (../drift), or DUSKBLOOM_REPO set.
+# Needs the app's repo beside this one (../duskbloom), or DUSKBLOOM_REPO set.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-repo=${DUSKBLOOM_REPO:-../drift}
+repo=${DUSKBLOOM_REPO:-../duskbloom}
 out=public/videos/showcase
 [[ -f "$repo/Package.swift" ]] || { echo "Duskbloom's repo isn't at $repo; set DUSKBLOOM_REPO." >&2; exit 1; }
 
