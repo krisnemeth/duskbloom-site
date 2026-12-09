@@ -15,7 +15,7 @@ const preview = ([light, mid, dark]: Colors) =>
   `radial-gradient(65% 85% at 74% 62%, ${mid} 0%, transparent 74%),` +
   `linear-gradient(160deg, ${mid}, ${dark} 70%)`;
 
-// What Lull is, at a glance: the colours (try your own), the styles, and
+// What Duskbloom is, at a glance: the colours (try your own), the styles, and
 // the text. How it behaves is in Features.
 export default function Overview() {
   const [colors, setColors] = useState<Colors>(PRESETS[0].colors);

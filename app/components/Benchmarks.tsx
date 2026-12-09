@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { COST, STYLE_COST } from "../content";
 
-// What Lull costs to run, animated in when it scrolls into view: the CPU
+// What Duskbloom costs to run, animated in when it scrolls into view: the CPU
 // figures count up and the GPU bars grow from the baseline, one style
 // after another. With reduced motion, everything simply appears.
 

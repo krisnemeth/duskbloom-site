@@ -2,14 +2,14 @@
 // are a one-file change here.
 
 export const VERSION = "0.3";
-export const REPO = "https://github.com/krisnemeth/lull";
-/** The latest release's installer: open it and drag Lull into Applications. */
-export const DOWNLOAD = `${REPO}/releases/latest/download/Lull.dmg`;
-export const INSTALL = "curl -fsSL https://raw.githubusercontent.com/krisnemeth/lull/main/install.sh | bash";
-/** Lull for GNOME: a GNOME Shell extension, installed from its repo. */
-export const LINUX_REPO = "https://github.com/krisnemeth/lull-gnome";
-export const LINUX_UUID = "lull@krisnemeth.github.io";
-export const LINUX_INSTALL = [`git clone ${LINUX_REPO}.git`, "cd lull-gnome", "./install.sh"];
+export const REPO = "https://github.com/krisnemeth/duskbloom";
+/** The latest release's installer: open it and drag Duskbloom into Applications. */
+export const DOWNLOAD = `${REPO}/releases/latest/download/Duskbloom.dmg`;
+export const INSTALL = "curl -fsSL https://raw.githubusercontent.com/krisnemeth/duskbloom/main/install.sh | bash";
+/** Duskbloom for GNOME: a GNOME Shell extension, installed from its repo. */
+export const LINUX_REPO = "https://github.com/krisnemeth/duskbloom-gnome";
+export const LINUX_UUID = "duskbloom@krisnemeth.github.io";
+export const LINUX_INSTALL = [`git clone ${LINUX_REPO}.git`, "cd duskbloom-gnome", "./install.sh"];
 /** The Linux install as one line, to paste. */
 export const LINUX_INSTALL_LINE = LINUX_INSTALL.join(" && ");
 export const LINUX_REQUIREMENTS = ["GNOME 45 or later", "Ubuntu 24.04, Debian 13, Fedora 39 or later"];
@@ -45,7 +45,7 @@ export type StyleDemo = { id: string; name: string; blurb: string; preset: strin
 
 // Matches Styles.swift. Each is shown in a different palette, since any
 // palette goes with any style. The showcase videos in /public/videos/showcase
-// are rendered by the app: `Lull --video <out.mp4> <preset> 10 <style>`.
+// are rendered by the app: `Duskbloom --video <out.mp4> <preset> 10 <style>`.
 export const STYLES: StyleDemo[] = [
   { id: "grainient", name: "Grainient", blurb: "A warped gradient with film grain.", preset: "wisteria-disco" },
   { id: "clean", name: "Clean", blurb: "The same, smooth as glass.", preset: "lagoon" },
@@ -67,7 +67,7 @@ export const COST = [
 ];
 
 /** GPU time per frame on an M1, in ms, at each style's own render
- * resolution (`Lull --bench`; see the README). */
+ * resolution (`Duskbloom --bench`; see the README). */
 export const STYLE_COST = [
   { style: "Grainient", retina: 1.9, ultrawide: 2.1 },
   { style: "Aurora", retina: 0.9, ultrawide: 3.1 },
@@ -97,6 +97,19 @@ export type Release = {
 };
 
 export const CHANGELOG: Release[] = [
+  {
+    version: "1.3.0",
+    date: "2026-12-09",
+    title: "Lull is now Duskbloom",
+    intro: "Same wallpapers, new name. Lull becomes Duskbloom, on the Mac and on Linux, and it has a new home at duskbloom.vercel.app.",
+    media: [{ kind: "icon" }],
+    items: [
+      "On the Mac: choose Update to Lull 1.3.0 at the top of Lull's menu, then Restart to Update. Duskbloom opens in Lull's place, with your styles, palettes, text and Open at Login, and Lull is removed",
+      "On Linux: choose Update to Lull 1.3.0, then Log Out to Update. When you sign back in, Lull hands over to Duskbloom with your settings and removes itself",
+      "The install commands, the downloads and the code now live under the Duskbloom name. The old links still work",
+    ],
+    outro: "Installing Duskbloom fresh while Lull is still there? Duskbloom takes Lull's settings and tidies Lull away the first time it opens.",
+  },
   {
     version: "1.2.0",
     date: "2026-12-08",

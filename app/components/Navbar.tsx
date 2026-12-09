@@ -208,7 +208,7 @@ export default function Navbar() {
         <div data-navbar-row className="flex items-center justify-between gap-4">
           <Link href="/" onClick={onLogoClick} className="flex items-center gap-2.5 rounded-full pl-1">
             <Image src="/icon.png" alt="" width={28} height={28} className="-my-1" />
-            <span className="font-serif text-[1.5rem] italic leading-none tracking-[-0.01em]">lull</span>
+            <span className="font-serif text-[1.5rem] italic leading-none tracking-[-0.01em]">duskbloom</span>
           </Link>
 
           <div className="flex items-center gap-4">

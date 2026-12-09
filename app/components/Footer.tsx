@@ -16,7 +16,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-[76rem] flex-col items-center gap-3 px-6 py-8 text-sm text-faint sm:flex-row sm:justify-between">
         <Link href="/" className="flex items-center gap-2 text-text">
           <Image src="/icon.png" alt="" width={22} height={22} />
-          <span className="font-serif text-[1.25rem] italic leading-none">lull</span>
+          <span className="font-serif text-[1.25rem] italic leading-none">duskbloom</span>
         </Link>
         <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
           <Link href="/changelog" className="text-muted hover:text-text">Changelog</Link>

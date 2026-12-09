@@ -71,7 +71,7 @@ export default function Showcase() {
   }, [shown]);
 
   return (
-    <section id="showcase" aria-label={`Showcase: Lull's styles on ${linux ? "Ubuntu" : "a MacBook"}`} className="relative scroll-mt-24 px-4 pt-8 sm:px-6">
+    <section id="showcase" aria-label={`Showcase: Duskbloom's styles on ${linux ? "Ubuntu" : "a MacBook"}`} className="relative scroll-mt-24 px-4 pt-8 sm:px-6">
       {/* Where the nav lands */}
       <div data-section-start aria-hidden />
       <div

@@ -6,8 +6,8 @@ import Navbar from "../components/Navbar";
 import { CHANGELOG, PRESETS, type ChangelogMedia } from "../content";
 
 export const metadata: Metadata = {
-  title: "Changelog · Lull",
-  description: "What's new in Lull, release by release.",
+  title: "Changelog · Duskbloom",
+  description: "What's new in Duskbloom, release by release.",
 };
 
 const formatDate = (iso: string) =>
@@ -76,7 +76,7 @@ function Media({ media }: { media: ChangelogMedia }) {
           className="flex aspect-[16/7] w-full items-center justify-center rounded-2xl border border-line"
           style={{ background: `radial-gradient(120% 140% at 30% 20%, ${light} 0%, ${mid} 45%, ${dark} 100%)` }}
         >
-          <Image src="/icon.png" alt="Lull's icon" width={144} height={144} className="size-28 drop-shadow-[0_18px_30px_rgb(0_0_0/0.35)] sm:size-36" />
+          <Image src="/icon.png" alt="Duskbloom's icon" width={144} height={144} className="size-28 drop-shadow-[0_18px_30px_rgb(0_0_0/0.35)] sm:size-36" />
         </div>
       );
     }
@@ -91,7 +91,7 @@ export default function Changelog() {
       <main className="mx-auto max-w-[60rem] px-6 pb-32 pt-34">
         <header className="mb-16 border-b border-line pb-12">
           <div className="text-xs font-medium uppercase tracking-[0.2em] text-faint">Changelog</div>
-          <h1 className="mt-4 font-serif text-[3.25rem] leading-[1] tracking-[-0.025em] sm:text-[4rem]">What&apos;s new in Lull.</h1>
+          <h1 className="mt-4 font-serif text-[3.25rem] leading-[1] tracking-[-0.025em] sm:text-[4rem]">What&apos;s new in Duskbloom.</h1>
           <p className="mt-6 text-sm text-muted">Every release, newest first.</p>
         </header>
 

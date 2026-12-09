@@ -15,16 +15,16 @@ type Step = { title: string; body: React.ReactNode; copy?: { text: string; label
 
 const MAC_STEPS: Step[] = [
   { title: "Copy the command", body: "One line, from here or the top of the page.", copy: { text: INSTALL, label: "Copy command" } },
-  { title: "Paste it into Terminal", body: "Press Return. Lull downloads, moves itself to Applications and opens." },
-  { title: "Pick a style", body: "Click Lull's icon in the menu bar, choose a style, then a palette." },
+  { title: "Paste it into Terminal", body: "Press Return. Duskbloom downloads, moves itself to Applications and opens." },
+  { title: "Pick a style", body: "Click Duskbloom's icon in the menu bar, choose a style, then a palette." },
 ];
 
 const LINUX_STEPS: Step[] = [
-  { title: "Copy the commands", body: "They fetch Lull for GNOME and run its installer.", copy: { text: LINUX_INSTALL_LINE, label: "Copy commands" } },
+  { title: "Copy the commands", body: "They fetch Duskbloom for GNOME and run its installer.", copy: { text: LINUX_INSTALL_LINE, label: "Copy commands" } },
   { title: "Paste them into a terminal", body: "Press Enter, then log out and back in: GNOME only picks up a new extension when you sign in." },
   {
     title: "Turn it on",
-    body: <>Run <code className="break-all font-mono text-[0.8125rem] text-text">gnome-extensions enable {LINUX_UUID}</code>, then pick a style from Lull&apos;s icon in the top bar.</>,
+    body: <>Run <code className="break-all font-mono text-[0.8125rem] text-text">gnome-extensions enable {LINUX_UUID}</code>, then pick a style from Duskbloom&apos;s icon in the top bar.</>,
   },
 ];
 
@@ -74,7 +74,7 @@ export default function Home() {
       <header id="top" className="mx-auto max-w-[calc(52rem+16px)] px-6 pb-4 pt-24 text-center sm:pt-28">
         <Image
           src="/icon.png"
-          alt="Lull's icon"
+          alt="Duskbloom's icon"
           width={112}
           height={112}
           priority
@@ -161,7 +161,7 @@ export default function Home() {
               </div>
               <div className="mt-6 flex max-w-[32rem] flex-col gap-4 leading-relaxed text-muted">
                 <p>
-                  I&apos;m a software developer and designer. Lull started with the animated
+                  I&apos;m a software developer and designer. Duskbloom started with the animated
                   gradient on my portfolio: I wanted it behind my own desktop too,
                   without a browser tab running all day.
                 </p>
@@ -170,8 +170,8 @@ export default function Home() {
                   my first native Mac app, and it&apos;s free.
                 </p>
                 <p>
-                  My work machine runs Linux, and I wanted Lull there too, so I
-                  made Lull for GNOME: the same styles and palettes, as a GNOME
+                  My work machine runs Linux, and I wanted Duskbloom there too, so I
+                  made Duskbloom for GNOME: the same styles and palettes, as a GNOME
                   Shell extension. Also free.
                 </p>
                 <p className="text-text">

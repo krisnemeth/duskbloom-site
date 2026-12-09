@@ -1,6 +1,6 @@
-import { LullIcon } from "./MenuBar";
+import { DuskbloomIcon } from "./MenuBar";
 
-// Ubuntu's desktop over the mock screen: GNOME's top bar, with Lull's
+// Ubuntu's desktop over the mock screen: GNOME's top bar, with Duskbloom's
 // icon among the status icons, and the Ubuntu Dock down the left. Sized in
 // cqw of the screen, as on a 1920 px display.
 
@@ -14,7 +14,7 @@ export function UbuntuTopBar() {
       </div>
       <span className="absolute left-1/2 -translate-x-1/2">Dec 4&nbsp;&nbsp;09:41</span>
       <div className="flex items-center gap-[0.7cqw] px-[0.3cqw]">
-        <span className="flex [&_svg]:h-[0.95cqw] [&_svg]:w-[0.95cqw]" title="Lull"><LullIcon /></span>
+        <span className="flex [&_svg]:h-[0.95cqw] [&_svg]:w-[0.95cqw]" title="Duskbloom"><DuskbloomIcon /></span>
         <svg viewBox="0 0 16 16" className="h-[0.9cqw] w-[0.9cqw]" fill="currentColor" aria-hidden>
           <path d="M8 13.5 5.9 11.2a3 3 0 0 1 4.2 0Z" />
           <path d="M8 7.8a5.4 5.4 0 0 1 3.8 1.6l-1 1a4 4 0 0 0-5.6 0l-1-1A5.4 5.4 0 0 1 8 7.8Z" />

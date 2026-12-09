@@ -1,4 +1,4 @@
-# Lull website
+# Duskbloom website
 
 The landing page, built with Next.js and Tailwind. Copy lives in
 `app/content.ts`, so most updates are a change to that one file.
@@ -15,7 +15,7 @@ gets a button and its video. So, once the style is in the Mac app:
 
 1. Add it to `STYLES`, with a one-line blurb and the palette to show it in.
 2. Render its video from the app's real shader. With the app's repo beside
-   this one (`../drift`, or set `LULL_REPO`):
+   this one (`../drift`, or set `DUSKBLOOM_REPO`):
 
    ```sh
    scripts/render-showcase.sh          # renders styles that have no video yet
@@ -29,5 +29,5 @@ gets a button and its video. So, once the style is in the Mac app:
 ## Releases
 
 The changelog is written by hand, so each release gets a short post rather
-than raw commit notes. When Lull or Lull for GNOME ships a version, add its
+than raw commit notes. When Duskbloom or Duskbloom for GNOME ships a version, add its
 post to `CHANGELOG`. Pushing to `main` deploys the site.

@@ -5,7 +5,7 @@ import { INSTALL, LINUX_INSTALL_LINE } from "../content";
 import { usePlatform } from "../lib/platform";
 
 // The install command, ready to copy: the hero's one call to action. On
-// Linux it's Lull for GNOME's.
+// Linux it's Duskbloom for GNOME's.
 export default function CopyCommand() {
   const command = usePlatform() === "linux" ? LINUX_INSTALL_LINE : INSTALL;
   const [copied, setCopied] = useState(false);

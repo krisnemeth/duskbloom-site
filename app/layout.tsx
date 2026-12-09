@@ -9,13 +9,16 @@ const serif = Instrument_Serif({ variable: "--font-serif", subsets: ["latin"], w
 const bebas = Bebas_Neue({ variable: "--font-bebas", subsets: ["latin"], weight: "400" });
 
 export const metadata: Metadata = {
-  title: "Lull: animated gradient wallpapers for Mac and Linux",
+  metadataBase: new URL("https://duskbloom.vercel.app"),
+  title: "Duskbloom: animated gradient wallpapers for Mac and Linux",
   description:
     "A light, animated wallpaper app that turns your desktop into slowly shifting light: gradients, auroras, an orb. Free, native on Mac and Linux, and it rests the moment you can't see it.",
   openGraph: {
-    title: "Lull: animated gradient wallpapers for Mac and Linux",
+    title: "Duskbloom: animated gradient wallpapers for Mac and Linux",
     description: "A light, animated wallpaper app for Mac and Linux that turns your desktop into slowly shifting light.",
     images: ["/videos/showcase/grainient.jpg"],
+    url: "/",
+    siteName: "Duskbloom",
   },
 };
 

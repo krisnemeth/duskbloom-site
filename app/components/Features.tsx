@@ -2,7 +2,7 @@ import { PRESETS } from "../content";
 import Benchmarks from "./Benchmarks";
 import { Tile } from "./Card";
 
-// How Lull behaves, by weight: what it costs gets the big tile, the
+// How Duskbloom behaves, by weight: what it costs gets the big tile, the
 // things people choose it for get medium ones, and the details that
 // still matter get small ones. (What it looks like is in Overview.)
 //
@@ -54,7 +54,7 @@ export default function Features() {
       <div className={`${PANEL} md:col-span-8`}>
         <Benchmarks
           title="Native, and nearly free to run"
-          body="Swift and Metal. Each display draws only the frames it needs, and Lull stops completely when the desktop is covered, locked or asleep."
+          body="Swift and Metal. Each display draws only the frames it needs, and Duskbloom stops completely when the desktop is covered, locked or asleep."
         />
       </div>
 
@@ -94,7 +94,7 @@ export default function Features() {
         title="Looks after itself"
         body="Opens at login if you like and pauses on battery if you ask. Or pause it yourself, any time."
       >
-        {/* A slice of Lull's menu */}
+        {/* A slice of Duskbloom's menu */}
         <div className="w-full max-w-[16rem] rounded-xl border border-line bg-panel p-1.5 text-[0.8125rem] short:p-1 short:text-xs shadow-[0_8px_24px_-12px_rgb(13_14_16/0.25)]">
           {[
             { label: "Pause Animation", on: false },
@@ -119,7 +119,7 @@ export default function Features() {
       <Detail
         icon={icon(<><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></>)}
         title="Matches your lock screen"
-        body="Mission Control and the lock screen show a still of Lull's."
+        body="Mission Control and the lock screen show a still of Duskbloom's."
       />
       <Detail
         icon={icon(<><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="9" cy="9" r="2" /><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21" /></>)}

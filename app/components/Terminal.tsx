@@ -18,8 +18,8 @@ const SESSIONS: Session[] = [
       {
         cmd: INSTALL,
         out: [
-          { text: "Downloading Lull…", tone: "text-faint", delay: 450 },
-          { text: "✓ Installed to /Applications/Lull.app. Look for its icon in your menu bar.", tone: "text-[#9ee6b8]", delay: 1050 },
+          { text: "Downloading Duskbloom…", tone: "text-faint", delay: 450 },
+          { text: "✓ Installed to /Applications/Duskbloom.app. Look for its icon in your menu bar.", tone: "text-[#9ee6b8]", delay: 1050 },
         ],
       },
     ],
@@ -29,13 +29,13 @@ const SESSIONS: Session[] = [
     title: "Ubuntu Terminal",
     copy: LINUX_INSTALL_LINE,
     entries: [
-      { cmd: LINUX_INSTALL[0], cwd: "~", out: [{ text: "Cloning into 'lull-gnome'...", delay: 700 }] },
+      { cmd: LINUX_INSTALL[0], cwd: "~", out: [{ text: "Cloning into 'duskbloom-gnome'...", delay: 700 }] },
       { cmd: LINUX_INSTALL[1], cwd: "~", out: [] },
       {
         cmd: LINUX_INSTALL[2],
-        cwd: "~/lull-gnome",
+        cwd: "~/duskbloom-gnome",
         out: [
-          { text: "Lull is installed. Log out and back in, then run:", delay: 900 },
+          { text: "Duskbloom is installed. Log out and back in, then run:", delay: 900 },
           { text: `  gnome-extensions enable ${LINUX_UUID}`, delay: 120 },
         ],
       },
@@ -43,7 +43,7 @@ const SESSIONS: Session[] = [
   },
 ];
 
-const FINAL_CWD = "~/lull-gnome";
+const FINAL_CWD = "~/duskbloom-gnome";
 const TYPE_MS = 14;
 const HOLD_MS = 4200; // how long a finished session stays up
 
@@ -113,7 +113,7 @@ function UbuntuBar({ title, copyButton }: { title: string; copyButton: React.Rea
   );
 }
 
-// A terminal window that takes turns installing Lull on a Mac and on
+// A terminal window that takes turns installing Duskbloom on a Mac and on
 // Ubuntu, restyling itself for each. It plays while it's on screen.
 export default function Terminal() {
   const box = useRef<HTMLDivElement>(null);

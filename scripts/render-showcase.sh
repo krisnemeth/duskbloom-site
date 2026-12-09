@@ -7,13 +7,13 @@
 #   scripts/render-showcase.sh aurora orb    # these again
 #   scripts/render-showcase.sh --all
 #
-# Needs the app's repo beside this one (../drift), or LULL_REPO set.
+# Needs the app's repo beside this one (../drift), or DUSKBLOOM_REPO set.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-repo=${LULL_REPO:-../drift}
+repo=${DUSKBLOOM_REPO:-../drift}
 out=public/videos/showcase
-[[ -f "$repo/Package.swift" ]] || { echo "Lull's repo isn't at $repo; set LULL_REPO." >&2; exit 1; }
+[[ -f "$repo/Package.swift" ]] || { echo "Duskbloom's repo isn't at $repo; set DUSKBLOOM_REPO." >&2; exit 1; }
 
 # "id preset" for each style, read from content.ts.
 styles=$(sed -n '/^export const STYLES/,/^];/p' app/content.ts \
@@ -28,7 +28,7 @@ while read -r id preset; do
     continue
   fi
   echo "Rendering ${id} in ${preset}…"
-  "$repo/.build/release/Lull" --video "$out/$id.mp4" "$preset" 10 "$id"
+  "$repo/.build/release/Duskbloom" --video "$out/$id.mp4" "$preset" 10 "$id"
   # The still shown before the video plays.
   ffmpeg -loglevel error -y -ss 3 -i "$out/$id.mp4" -frames:v 1 -q:v 3 "$out/$id.jpg"
 done <<< "$styles"

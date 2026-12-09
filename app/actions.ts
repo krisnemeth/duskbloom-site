@@ -45,10 +45,10 @@ export async function sendMessage(_: ContactState, form: FormData): Promise<Cont
     method: "POST",
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
     body: JSON.stringify({
-      from: process.env.CONTACT_FROM || "Lull <onboarding@resend.dev>",
+      from: process.env.CONTACT_FROM || "Duskbloom <onboarding@resend.dev>",
       to: [to],
       reply_to: fields.email,
-      subject: `Lull: message from ${fields.name}`,
+      subject: `Duskbloom: message from ${fields.name}`,
       text: `${fields.message}\n\n${fields.name} <${fields.email}>`,
     }),
   });
