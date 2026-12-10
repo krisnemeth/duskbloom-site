@@ -98,6 +98,33 @@ export type Release = {
 
 export const CHANGELOG: Release[] = [
   {
+    version: "1.3.1",
+    date: "2026-12-10",
+    title: "Each style, a little more its own",
+    intro: "Every style started life somewhere, and now each one has a touch that's only Duskbloom's. On the Mac, choose Update to Duskbloom 1.3.1 at the top of the menu.",
+    media: [
+      {
+        kind: "gallery",
+        items: [
+          { src: "/videos/showcase/grainient.jpg", label: "Grainient" },
+          { src: "/videos/showcase/aurora.jpg", label: "Aurora" },
+          { src: "/videos/showcase/soft-aurora.jpg", label: "Soft Aurora" },
+          { src: "/videos/showcase/orb.jpg", label: "Orb" },
+          { src: "/videos/showcase/blinds.jpg", label: "Blinds" },
+          { src: "/videos/showcase/clean.jpg", label: "Clean" },
+        ],
+      },
+    ],
+    items: [
+      "Grainient and Clean: the colours curl under a second, slower warp, and the light settles into the dark colour at the edges",
+      "Aurora: soft rays run through the curtain, which now slowly leans",
+      "Soft Aurora: the bands tilt and sway across the screen",
+      "Orb: a second, fainter highlight runs the other way round, and the ring breathes a little out of round",
+      "Blinds: the slats lean",
+    ],
+    outro: "Still on Lull? Update to Lull 1.3.1 moves you to Duskbloom, settings and all. Duskbloom for GNOME has its own shaders, so it stays at 1.3.0.",
+  },
+  {
     version: "1.3.0",
     date: "2026-12-09",
     title: "Lull is now Duskbloom",
