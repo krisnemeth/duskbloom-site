@@ -139,18 +139,22 @@ export default function Benchmarks({ title, body }: { title: string; body: strin
           Measured on an M1.
         </p>
 
-        {/* The same numbers, for screen readers */}
-        <table className="sr-only">
-          <caption>GPU time per frame, in milliseconds</caption>
-          <thead>
-            <tr><th>Style</th>{SERIES.map((s) => <th key={s.key}>{s.label}</th>)}</tr>
-          </thead>
-          <tbody>
-            {STYLE_COST.map((row) => (
-              <tr key={row.style}><th>{row.style}</th>{SERIES.map((s) => <td key={s.key}>{row[s.key]}</td>)}</tr>
-            ))}
-          </tbody>
-        </table>
+        {/* The same numbers, for screen readers. The wrapper does the hiding:
+            a table ignores sr-only's 1px width, and would widen the page on
+            phones. */}
+        <div className="sr-only">
+          <table>
+            <caption>GPU time per frame, in milliseconds</caption>
+            <thead>
+              <tr><th>Style</th>{SERIES.map((s) => <th key={s.key}>{s.label}</th>)}</tr>
+            </thead>
+            <tbody>
+              {STYLE_COST.map((row) => (
+                <tr key={row.style}><th>{row.style}</th>{SERIES.map((s) => <td key={s.key}>{row[s.key]}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </figure>
     </div>
   );

@@ -34,11 +34,12 @@ export default function Overview() {
           <div className="absolute left-5 top-5 flex items-center gap-1.5 rounded-full bg-black/25 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-md">
             <PointerIcon className="size-3.5" /> Try it: pick a colour or a palette
           </div>
-          <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-4 p-5">
-            {/* The three colours */}
-            <div className="flex gap-1 rounded-full bg-black/25 p-1.5 backdrop-blur-md">
+          <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 p-4 sm:gap-4 sm:p-5">
+            {/* The three colours; on phones each swatch sits above its
+                label, so all three fit */}
+            <div className="flex gap-1 rounded-2xl sm:rounded-full bg-black/25 p-1.5 backdrop-blur-md">
               {SLOTS.map((label, i) => (
-                <label key={label} className="group flex items-center gap-2 rounded-full py-1.5 pl-1.5 pr-2.5 text-white ring-1 ring-inset ring-white/15 transition-colors hover:bg-white/15 hover:ring-white/30">
+                <label key={label} className="group flex flex-col items-center gap-1.5 rounded-xl px-1.5 py-2 sm:flex-row sm:gap-2 sm:rounded-full sm:py-1.5 sm:pl-1.5 sm:pr-2.5 text-white ring-1 ring-inset ring-white/15 transition-colors hover:bg-white/15 hover:ring-white/30">
                   <span className="relative h-6 w-6 overflow-hidden rounded-full ring-2 ring-white/70" style={{ background: colors[i] }}>
                     <input
                       type="color"
@@ -48,16 +49,16 @@ export default function Overview() {
                       aria-label={`${label} colour`}
                     />
                   </span>
-                  <span className="text-left leading-tight">
+                  <span className="text-center leading-tight sm:text-left">
                     <span className="block text-[0.6875rem] text-white/70">{label}</span>
                     <span className="block font-mono text-xs uppercase">{colors[i]}</span>
                   </span>
-                  <PencilIcon className="size-3 text-white/60 transition-colors group-hover:text-white" />
+                  <PencilIcon className="hidden size-3 sm:block text-white/60 transition-colors group-hover:text-white" />
                 </label>
               ))}
             </div>
             {/* Start from a palette */}
-            <div className="flex gap-1.5 rounded-full bg-black/25 p-1.5 backdrop-blur-md" role="group" aria-label="Start from a palette">
+            <div className="flex gap-1 rounded-full sm:gap-1.5 bg-black/25 p-1.5 backdrop-blur-md" role="group" aria-label="Start from a palette">
               {PRESETS.map((p) => (
                 <button
                   key={p.id}
